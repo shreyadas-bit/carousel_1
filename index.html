@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Course Carousel Template</title>
+    <link rel="stylesheet" href="./carousel-template.css" />
+  </head>
+  <body>
+    <div id="course-carousel-root"></div>
+    <script type="module">
+      import { mountAccessibleCarousel } from "./carousel-template.js";
+
+      mountAccessibleCarousel(document.getElementById("course-carousel-root"), {
+        label: "Module Walkthrough",
+        // Optional per-course redesign overrides:
+        theme: {
+          "--carousel-accent": "#0f4c81",
+          "--carousel-radius": "12px"
+        },
+        // Add, remove, or reorder slides; omit `image` or `cta` when not needed:
+        slides: [
+          {
+            heading: "Slide 1 Title",
+            body: "Add concise learner copy here.",
+            image: {
+              src: "",
+              alt: "",
+              caption: ""
+            },
+            cta: {
+              label: "",
+              href: ""
+            }
+          },
+          {
+            heading: "Slide 2 Title",
+            body: "Add second slide copy or leave blank to customize later."
+          }
+        ]
+      });
+    </script>
+  </body>
+</html>
